@@ -1,0 +1,62 @@
+Building and deploying a responsive website "Restro" using reactjs and tailwindcss | frontend
+
+Create a vite project : npm create vite@latest . 
+Clear index.css, App.css
+Import assets, data
+Update title & favicon in index.html
+
+Add tailwind support
+npm install tailwindcss @tailwindcss/vite
+Add the below in vite.config.js
+import tailwindcss from '@tailwindcss/vite'
+plugins: [react(), tailwindcss()],
+
+Add in css
+@import "tailwindcss" 
+
+npm install lenis motion lucide-react 
+lenis - for smooth scrolling effect
+motion - to add animation 
+lucide-react - to insert icons
+
+transition - used to make changes to CSS properties happen smoothly instead of instantly
+Common Tailwind transition classes
+Class	                       Meaning
+transition	           Enables transitions for common properties
+transition-colors	   Smoothly transitions colors
+transition-opacity	   Smoothly transitions opacity
+transition-transform   Smoothly transitions transforms
+transition-all	       Transitions all properties
+duration-300	       Transition takes 300ms
+ease-in	               Starts slowly
+ease-out	           Ends slowly
+ease-in-out	           Slow at both ends
+
+mx-auto - used to horizontally center a container.
+
+Flexbox - It is a CSS layout system that helps you arrange elements in a row or column and control their:
+direction spacing alignment size position
+
+When flex-direction: row;
+you have:
+Main axis (justify-content)    → horizontal
+Cross axis (align-items)   ↓ vertical
+
+aspect-square - makes an element maintain a 1:1 width-to-height ratio.
+inset: 0 = top: 0;right: 0;bottom: 0;left: 0;
+fixed inset-0 is a very common pattern for full-screen overlays/modals/mobile menus.
+bg-white/70    → 70% white + 30% transparency
+backdrop-blur-md - creates a blur effect on whatever is behind the element.
+bg-white/70 backdrop-blur-md - Together they create a glassmorphism/frosted glass effect.
+transform - enables CSS transformations such as: translate scale rotate skew
+translate-x-0 = The element is in its normal horizontal position.
+translate-x-full = The element moves horizontally by its own full width.
+
+HeroSection
+Animated 
+About
+Stats 
+Dishes
+Features
+BookingProcess
+Timing

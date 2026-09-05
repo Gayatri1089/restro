@@ -1,0 +1,24 @@
+import Lenis from 'lenis'
+import React, { useEffect } from 'react'
+9
+const LenisScroll = () => {
+  useEffect(()=>{
+    const lenis = new Lenis({
+        duration: 1.2,
+        smoothWheel: true,
+        syncTouch: false,
+        anchors: {
+            offset: -120
+        },
+    });
+    const raf = (time) => {
+        lenis.raf(time);
+        requestAnimationFrame(raf);
+
+    }
+    requestAnimationFrame(raf);
+  },[])
+  return null
+}
+
+export default LenisScroll
